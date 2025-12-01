@@ -1,0 +1,25 @@
+=====SIMPLE CALCULATOR=====
+1. Calculate
+2. Clear
+3. Exit
+Choose an option (1/2/3): 1
+Enter first number: 12
+Enter operator (+. *, /): +
+Enter second number: 45
+Result: 57.0
+
+=====SIMPLE CALCULATOR =====
+1. Calculate
+2. Clear
+3. Exit
+Choose an option (1/2/3): 1
+Enter first number: 47.3
+Enter operator (+, -, *, /):
+Enter second number: 45.
+Result: 2.299999999999997
+
+=====SIMPLE CALCULATOR=====
+1. Calculate
+2. Clear
+3. Exit
+Choose an option (1/2/3):
